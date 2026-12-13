@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(sf org display:*)",
+      "Bash(sf org list:*)",
+      "Bash(sf project retrieve start:*)",
+      "Bash(sf apex run test:*)",
+      "Bash(sf code-analyzer run:*)",
+      "Bash(git status)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)"
+    ],
+    "ask": [
+      "Bash(sf project deploy start:*)",
+      "Bash(sf data:*)",
+      "Bash(git commit:*)",
+      "Bash(git push:*)"
+    ],
+    "deny": [
+      "Bash(sf org delete:*)",
+      "Bash(sf org logout:*)",
+      "Read(./.env)",
+      "Read(./**/*.key)",
+      "Read(./**/server.key)"
+    ]
+  }
+} 
